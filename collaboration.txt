@@ -1,2 +1,6 @@
 This change was made by Thirumalesh in a feature branch.
+<<<<<<< HEAD
 Line added from main branch
+=======
+Line added from conflict-branch
+>>>>>>> conflict-branch
