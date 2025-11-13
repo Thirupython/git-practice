@@ -1,0 +1,3 @@
+Day 4: Git Advanced Practice
+- Created new file
+- Will commit and push to GitHub
